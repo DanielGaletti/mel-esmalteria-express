@@ -5,7 +5,6 @@ import { Diferenciais } from './components/Diferenciais'
 import { Servicos } from './components/Servicos'
 import { Gel } from './components/Gel'
 import { Galeria } from './components/Galeria'
-import { Vitrine } from './components/Vitrine'
 import { Sobre } from './components/Sobre'
 import { Contato } from './components/Contato'
 import { Footer } from './components/Footer'
@@ -27,7 +26,6 @@ export function App() {
       <main id="conteudo">
         <Hero />
         <Diferenciais />
-        <Vitrine />
         <Servicos onEscolher={(servico) => agendar({ servico })} />
         <Gel onEscolher={() => agendar({ servico: 'esmaltacao-gel' })} />
         <Galeria onEscolher={(estilo) => agendar({ servico: 'decoradas', obs: `Gostei do estilo "${estilo}" da galeria.` })} />

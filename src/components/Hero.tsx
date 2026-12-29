@@ -22,14 +22,10 @@ export function Hero() {
         </div>
         <p className="mt-6 text-sm"><StatusAgora /></p>
       </div>
-      <picture>
-        <source media="(min-width: 64rem)" type="image/webp" width="2000" height="1125" sizes="100vw"
-          srcSet={`${src('hero-desktop', 1400)} 1400w, ${src('hero-desktop', 2000)} 2000w`} />
-        <img src={src('hero-mobile', 720)} srcSet={`${src('hero-mobile', 720)} 720w, ${src('hero-mobile', 1080)} 1080w`} sizes="100vw"
-          width="1080" height="1080" fetchPriority="high"
-          alt="Leque de unhas vermelhas com uma dourada ao centro, sobre cetim preto e um fio dourado que forma um coração"
-          className="heroi-img -mt-20 block h-auto w-full sm:mx-auto sm:max-w-2xl lg:absolute lg:inset-0 lg:mt-0 lg:h-full lg:max-w-none lg:object-cover lg:object-right" />
-      </picture>
+      <img src={src('hero', 1000)} srcSet={`${src('hero', 1000)} 1000w, ${src('hero', 2000)} 2000w`}
+        sizes="(min-width: 64rem) 66vw, 130vw" width="2000" height="1333" fetchPriority="high"
+        alt="Manicure passando esmalte rosa-claro na unha de uma cliente"
+        className="heroi-img mt-8 block aspect-square h-auto w-full object-cover sm:aspect-3/2 lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:aspect-auto lg:h-full lg:w-[66%]" />
     </section>
   )
 }

@@ -14,7 +14,7 @@ export function Footer({ onPrivacidade }: { onPrivacidade: () => void }) {
             </ul>
           </nav>
         </div>
-        <p className="mt-6 text-sm text-claro/80">© 2026 {site.nomeCompleto}. Todos os direitos reservados. {site.endereco.cidade} - {site.endereco.uf}.</p>
+        <p className="mt-6 text-sm text-claro/80">© 2026 {site.nomeCompleto}. Todos os direitos reservados. {site.endereco.cidade} - {site.endereco.uf}. Fotos ilustrativas: Unsplash.</p>
       </div>
     </footer>
   )

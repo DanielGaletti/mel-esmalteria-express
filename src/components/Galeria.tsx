@@ -18,7 +18,7 @@ export function Galeria({ onEscolher }: { onEscolher: (estilo: string) => void }
         <div>
           <h2 id="titulo-galeria" className="titulo-secao">Escolha a sua próxima unha</h2>
           <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-fumo">
-            {ilustrativa ? 'Ideias para se inspirar, em imagens ilustrativas. Os trabalhos feitos no salão estão no Instagram.' : 'Trabalhos feitos aqui no salão. Toque para ver de perto.'}
+            {ilustrativa ? 'Ideias para se inspirar, em fotos ilustrativas. Os trabalhos feitos no salão estão no Instagram.' : 'Trabalhos feitos aqui no salão. Toque para ver de perto.'}
           </p>
         </div>
         <LinkExterno href={site.instagram} className="botao botao-linha"><IconeInstagram /> Seguir {site.arroba}</LinkExterno>

@@ -23,7 +23,7 @@ export function Gel({ onEscolher }: { onEscolher: () => void }) {
           <button type="button" onClick={onEscolher} className="botao botao-ouro mt-9 self-start">Quero fazer em gel</button>
         </div>
         <div className="relative">
-          <Imagem nome="gel" alt="Três unhas vermelhas brilhantes sobre cetim preto" larguras={[640, 1200]} w={1200} h={1400}
+          <Imagem nome="gel" alt="Mão de cliente dentro da cabine de luz que seca o gel" larguras={[640, 1200]} w={1200} h={1400}
             sizes="(min-width: 64rem) 50vw, 100vw" className="aspect-square size-full object-cover lg:absolute lg:inset-0 lg:aspect-auto" />
         </div>
       </div>

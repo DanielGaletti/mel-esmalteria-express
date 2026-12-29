@@ -32,7 +32,7 @@ src/
   data/         serviços e galeria
   lib/          horário de funcionamento e mensagem do WhatsApp
   seo/          meta tags e dados estruturados
-scripts/        pré-renderização, publicação e arte 3D
+scripts/        pré-renderização, publicação, fotos e logo
 ```
 
 ## Confirmar com o salão
@@ -44,7 +44,7 @@ scripts/        pré-renderização, publicação e arte 3D
 
 ## Trocar pelas fotos reais
 
-As imagens são ilustrações 3D criadas para este site (`scripts/arte`), identificadas como ilustrativas na página. Para usar fotos do salão:
+As fotos atuais são do Unsplash (créditos em `FOTOS.md`, geradas por `scripts/fotos.py`) e estão identificadas como ilustrativas na página. Para usar fotos do salão:
 
 1. Salve cada foto em 4:5 como `public/img/nome-960.webp` e `public/img/nome-480.webp`.
 2. Atualize `img`, `titulo` e `alt` em `src/data/galeria.ts`.

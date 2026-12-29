@@ -8,7 +8,7 @@ export function Sobre() {
     <section id="sobre" aria-labelledby="titulo-sobre" className="bg-rosa">
       <div className="grid lg:grid-cols-2">
         <div className="relative">
-          <Imagem nome="sobre" alt="Três vidros de esmalte, nas cores vinho, vermelho e rosé, ao lado de unhas nas mesmas cores" larguras={[640, 1200]} w={1200} h={1400}
+          <Imagem nome="sobre" alt="Profissional cuidando das unhas de uma cliente na mesa de manicure" larguras={[640, 1200]} w={1200} h={1400}
           sizes="(min-width: 64rem) 50vw, 100vw" className="aspect-5/4 size-full object-cover lg:absolute lg:inset-0 lg:aspect-auto" />
         </div>
         <div className="flex flex-col justify-center px-5 py-16 sm:px-8 lg:max-w-[36rem] lg:py-20 lg:pl-16">

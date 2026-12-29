@@ -49,8 +49,8 @@
 @utility campo { @apply min-h-12 w-full rounded-xl border border-[#8f7b78] bg-white px-4 text-base text-grafite placeholder:text-fumo; }
 
 /* No celular, a imagem do topo se dissolve no preto. */
-.heroi-img { mask-image: linear-gradient(transparent, #000 28%); }
-@media (min-width: 64rem) { .heroi-img { mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.35), #000 48%); } }
+.heroi-img { mask-image: linear-gradient(transparent, #000 18%); }
+@media (min-width: 64rem) { .heroi-img { mask-image: linear-gradient(90deg, transparent 1%, #000 45%), linear-gradient(rgb(0 0 0 / 0.25), #000 24%); mask-composite: intersect; mask-repeat: no-repeat; } }
 
 /* Gaveta: sobe no celular, entra pela direita no desktop. */
 dialog { max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: inherit; }
