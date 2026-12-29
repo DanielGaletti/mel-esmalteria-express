@@ -5,7 +5,7 @@ from PIL import Image
 
 origem, destino = Path(sys.argv[1]), Path(sys.argv[2])
 destino.mkdir(parents=True, exist_ok=True)
-LARGURAS = {"hero-desktop": (2000, 1400), "hero-mobile": (1080, 720), "sobre": (1200, 640)}
+LARGURAS = {"hero-desktop": (2000, 1400), "hero-mobile": (1080, 720), "sobre": (1200, 640), "gel": (1200, 640), "esmaltes": (2000, 1000)}
 for png in sorted(origem.glob("*.png")):
     img = Image.open(png).convert("RGB")
     for w in LARGURAS.get(png.stem, (960, 480)):

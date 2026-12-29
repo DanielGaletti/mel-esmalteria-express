@@ -5,13 +5,13 @@
  */
 export const ilustrativa = true
 export const galeria = [
-  { img: 'mel-escorrido', titulo: 'Mel escorrido', alt: 'Três unhas amendoadas claras com gotas cor de mel escorrendo da ponta' },
+  { img: 'vermelho', titulo: 'Vermelho clássico', alt: 'Cinco unhas em leque com esmalte vermelho brilhante sobre cetim preto' },
+  { img: 'coracao', titulo: 'Coraçãozinho', alt: 'Três unhas rosadas, a do meio com um pequeno coração vermelho' },
   { img: 'francesinha', titulo: 'Francesinha', alt: 'Quatro unhas rosadas com ponta branca em curva' },
   { img: 'olho-de-gato', titulo: 'Olho de gato', alt: 'Três unhas vinho com faixa de luz acobreada na diagonal' },
-  { img: 'vermelho', titulo: 'Vermelho clássico', alt: 'Cinco unhas em leque com esmalte vermelho brilhante' },
   { img: 'marmore', titulo: 'Mármore e dourado', alt: 'Três unhas brancas marmorizadas com veios dourados' },
   { img: 'glitter', titulo: 'Glitter em degradê', alt: 'Quatro unhas nude com glitter dourado concentrado nas pontas' },
-  { img: 'tartaruga', titulo: 'Tartaruga', alt: 'Três unhas em tons de mel, duas delas com manchas marrons' },
+  { img: 'tartaruga', titulo: 'Tartaruga', alt: 'Três unhas em âmbar com manchas marrons' },
   { img: 'flores', titulo: 'Margaridas', alt: 'Três unhas rosadas com pequenas margaridas brancas' },
   { img: 'preto-dourado', titulo: 'Preto com dourado', alt: 'Três unhas pretas, a do meio com linhas douradas em V' },
 ]

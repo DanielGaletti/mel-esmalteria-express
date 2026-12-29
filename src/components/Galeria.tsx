@@ -13,7 +13,7 @@ export function Galeria({ onEscolher }: { onEscolher: (estilo: string) => void }
   const mover = (d: number) => setI((x) => (x === null ? x : (x + d + galeria.length) % galeria.length))
 
   return (
-    <section id="galeria" aria-labelledby="titulo-galeria" className="pb-20 sm:pb-28">
+    <section id="galeria" aria-labelledby="titulo-galeria" className="py-20 sm:py-28">
       <div className="faixa flex flex-wrap items-end justify-between gap-x-10 gap-y-6">
         <div>
           <h2 id="titulo-galeria" className="titulo-secao">Escolha a sua próxima unha</h2>
@@ -30,7 +30,7 @@ export function Galeria({ onEscolher }: { onEscolher: (estilo: string) => void }
               <Imagem nome={g.img} alt={g.alt} larguras={[480, 960]} w={960} h={1200}
                 sizes={n === 0 ? '(min-width: 64rem) 34rem, 92vw' : '(min-width: 64rem) 17rem, 45vw'}
                 className="aspect-4/5 size-full object-cover transition-transform duration-700 ease-suave group-hover:scale-[1.04]" />
-              <span className="absolute bottom-2.5 left-2.5 rounded-full bg-nude px-3 py-1.5 text-xs font-semibold sm:bottom-3.5 sm:left-3.5 sm:text-sm">{g.titulo}</span>
+              <span className="absolute bottom-2.5 left-2.5 rounded-full bg-claro px-3 py-1.5 text-xs font-semibold sm:bottom-3.5 sm:left-3.5 sm:text-sm">{g.titulo}</span>
             </button>
           </li>
         ))}
@@ -41,9 +41,9 @@ export function Galeria({ onEscolher }: { onEscolher: (estilo: string) => void }
           <div className="flex min-h-0 flex-1 flex-col items-center gap-5 px-4 pb-6">
             <img key={foto.img} src={src(foto.img, 960)} alt={foto.alt} width="960" height="1200" className="painel-ativo min-h-0 w-auto max-w-full flex-1 rounded-2xl object-contain" />
             <div className="flex items-center gap-3">
-              <button type="button" onClick={() => mover(-1)} aria-label="Imagem anterior" className="grid size-13 place-items-center rounded-full border border-nude/40 hover:bg-nude/10"><ChevronLeft aria-hidden="true" /></button>
-              <button type="button" onClick={() => { setI(null); onEscolher(foto.titulo) }} className="botao bg-mel px-6 text-cacau hover:bg-nude">Quero esse estilo</button>
-              <button type="button" onClick={() => mover(1)} aria-label="Próxima imagem" className="grid size-13 place-items-center rounded-full border border-nude/40 hover:bg-nude/10"><ChevronRight aria-hidden="true" /></button>
+              <button type="button" onClick={() => mover(-1)} aria-label="Imagem anterior" className="grid size-13 place-items-center rounded-full border border-claro/40 hover:bg-claro/10"><ChevronLeft aria-hidden="true" /></button>
+              <button type="button" onClick={() => { setI(null); onEscolher(foto.titulo) }} className="botao botao-ouro px-6">Quero esse estilo</button>
+              <button type="button" onClick={() => mover(1)} aria-label="Próxima imagem" className="grid size-13 place-items-center rounded-full border border-claro/40 hover:bg-claro/10"><ChevronRight aria-hidden="true" /></button>
             </div>
             <p className="sr-only" aria-live="polite">{foto.titulo}, imagem {i! + 1} de {galeria.length}</p>
           </div>

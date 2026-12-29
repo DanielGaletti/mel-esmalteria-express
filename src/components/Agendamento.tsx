@@ -53,7 +53,7 @@ function Formulario({ pedido, onFechar, onPrivacidade }: { pedido: PedidoAberto;
           ))}
         </select>
         {servico && (
-          <div className="mt-3 rounded-xl bg-areia/50 p-4 text-[0.95rem] leading-relaxed">
+          <div className="mt-3 rounded-xl bg-rosa/50 p-4 text-[0.95rem] leading-relaxed">
             <p>{servico.detalhe}</p>
             <p className="mt-2 flex items-center gap-2 font-semibold"><Clock className="size-4" aria-hidden="true" /> Tempo médio: {servico.tempo}</p>
           </div>
@@ -69,7 +69,7 @@ function Formulario({ pedido, onFechar, onPrivacidade }: { pedido: PedidoAberto;
         <legend className="mb-2 font-semibold">Período <span className="font-normal text-fumo">(opcional)</span></legend>
         <div className="grid grid-cols-3 gap-2">
           {periodos.map((p) => (
-            <label key={p} className="grid min-h-12 cursor-pointer place-items-center rounded-xl border border-[#94867c] bg-white px-2 text-center text-[0.95rem] font-medium has-checked:border-mel has-checked:bg-mel has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-ambar">
+            <label key={p} className="grid min-h-12 cursor-pointer place-items-center rounded-xl border border-[#8f7b78] bg-white px-2 text-center text-[0.95rem] font-medium has-checked:border-ouro has-checked:bg-ouro has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-bronze">
               <input type="radio" name="periodo" value={p} checked={periodo === p} onChange={() => setPeriodo(p)} className="sr-only" />{p}
             </label>
           ))}

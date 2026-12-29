@@ -34,7 +34,7 @@ export function Header({ onAgendar }: { onAgendar: () => void }) {
   }, [menu])
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-40 border-b transition-colors duration-300 ${rolou || menu ? 'border-linha bg-nude' : 'border-transparent'}`}>
+    <header className={`escuro fixed inset-x-0 top-0 z-40 border-b text-claro transition-colors duration-300 ${rolou || menu ? 'border-claro/15 bg-preto' : 'border-transparent'}`}>
       <div className="faixa flex h-18 items-center justify-between gap-4">
         <a href="#inicio" aria-label="Mel Esmalteria Express, início" onClick={() => setMenu(false)}><Marca /></a>
         <nav aria-label="Principal" className="hidden lg:block">
@@ -42,7 +42,7 @@ export function Header({ onAgendar }: { onAgendar: () => void }) {
             {navegacao.map((n) => (
               <li key={n.id}>
                 <a href={`#${n.id}`} aria-current={ativa === n.id ? 'location' : undefined}
-                  className="block border-b-2 border-transparent px-3 py-2 text-[0.95rem] font-medium transition-colors hover:border-grafite/30 aria-[current]:border-ambar">
+                  className="block border-b-2 border-transparent px-3 py-2 text-[0.95rem] font-medium transition-colors hover:border-claro/40 aria-[current]:border-ouro">
                   {n.rotulo}
                 </a>
               </li>
@@ -50,7 +50,7 @@ export function Header({ onAgendar }: { onAgendar: () => void }) {
           </ul>
         </nav>
         <div className="flex items-center gap-1">
-          <button type="button" onClick={() => { setMenu(false); onAgendar() }} className="botao botao-cheio min-h-11 whitespace-nowrap px-5 text-sm">
+          <button type="button" onClick={() => { setMenu(false); onAgendar() }} className="botao botao-ouro min-h-11 whitespace-nowrap px-5 text-sm">
             Agendar<span className="-ml-1 hidden sm:inline"> horário</span>
           </button>
           <button type="button" className="-mr-2 grid size-12 place-items-center rounded-full lg:hidden" aria-expanded={menu} aria-controls="menu-celular"
@@ -59,12 +59,12 @@ export function Header({ onAgendar }: { onAgendar: () => void }) {
           </button>
         </div>
       </div>
-      <nav id="menu-celular" aria-label="Menu do celular" hidden={!menu} className="border-t border-linha bg-nude lg:hidden">
-        <ul className="faixa divide-y divide-linha pb-4">
+      <nav id="menu-celular" aria-label="Menu do celular" hidden={!menu} className="border-t border-claro/15 bg-preto lg:hidden">
+        <ul className="faixa divide-y divide-claro/15 pb-4">
           {navegacao.map((n) => (
             <li key={n.id}>
               <a href={`#${n.id}`} onClick={() => setMenu(false)} aria-current={ativa === n.id ? 'location' : undefined}
-                className="block py-3.5 font-titulo text-2xl font-semibold aria-[current]:text-ambar">{n.rotulo}</a>
+                className="block py-3.5 font-titulo text-2xl aria-[current]:text-ouro">{n.rotulo}</a>
             </li>
           ))}
         </ul>

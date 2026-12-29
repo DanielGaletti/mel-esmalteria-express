@@ -12,7 +12,7 @@ export function StatusAgora() {
   }, [])
   return (
     <span className="inline-flex items-center gap-2.5 font-medium">
-      <span aria-hidden="true" className={`size-2.5 shrink-0 rounded-full ${s?.aberto ? 'bg-[#2f7d46]' : 'bg-ambar'}`} />
+      <span aria-hidden="true" className={`size-2.5 shrink-0 rounded-full ${s?.aberto ? 'bg-[#5fc27e]' : 'bg-ouro'}`} />
       {s?.texto ?? 'Aberto de terça a sábado, a partir das 9h'}
     </span>
   )

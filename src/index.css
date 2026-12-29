@@ -1,62 +1,70 @@
 @import 'tailwindcss';
 
-@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
-@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-600-italic.woff2') format('woff2'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Italiana'; src: url('/fonts/italiana.woff2') format('woff2'); font-weight: 400; font-display: swap; }
 @font-face { font-family: 'Plus Jakarta Sans'; src: url('/fonts/jakarta.woff2') format('woff2-variations'); font-weight: 200 800; font-display: swap; }
 
 @theme {
-  --font-titulo: 'Cormorant Garamond', Georgia, serif;
+  /* Cores da marca: preto e dourado da logo, rosé dos destaques do Instagram, vermelho dos esmaltes. */
+  --font-titulo: 'Italiana', 'Didot', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --color-nude: #faf6f1;
-  --color-areia: #ddcfc0;
-  --color-linha: #e2d6c9;
-  --color-grafite: #2e2927;
-  --color-fumo: #625853;
-  --color-mel: #e2a03a;
-  --color-ambar: #8a4f0c;
-  --color-cacau: #2a1d18;
+  --color-claro: #fff8f7;
+  --color-rosa: #f7d9db;
+  --color-linha: #eccfd0;
+  --color-grafite: #1f1817;
+  --color-fumo: #64534f;
+  --color-ouro: #e3bd74;
+  --color-bronze: #8a5c14;
+  --color-preto: #0e0b0a;
+  --color-carvao: #1b1614;
   --ease-suave: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
   html:has(dialog[open]) { overflow: hidden; }
-  body { @apply bg-nude font-sans text-grafite antialiased; word-spacing: 0.06em; }
+  body { @apply bg-claro font-sans text-grafite antialiased; word-spacing: 0.06em; }
   #galeria { scroll-margin-top: 2.5rem; }
-  h1, h2, h3 { @apply font-titulo font-semibold; text-wrap: balance; }
+  h1, h2, h3 { @apply font-titulo font-normal; text-wrap: balance; }
   p { text-wrap: pretty; }
   button, [role='tab'] { cursor: pointer; }
-  ::selection { background: var(--color-mel); color: var(--color-cacau); }
-  :focus-visible { outline: 3px solid var(--color-ambar); outline-offset: 3px; }
-  .escuro :focus-visible { outline-color: var(--color-mel); }
+  ::selection { background: var(--color-ouro); color: var(--color-preto); }
+  :focus-visible { outline: 3px solid var(--color-bronze); outline-offset: 3px; }
+  .escuro :focus-visible { outline-color: var(--color-ouro); }
 }
 
 @utility faixa { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
-@utility titulo-secao { @apply font-titulo text-[2.6rem] leading-[1.02] tracking-[-0.02em] sm:text-6xl; }
+@utility titulo-secao { @apply font-titulo text-[2.55rem] leading-[1.06] sm:text-[3.5rem]; }
 @utility botao {
   @apply inline-flex min-h-13 items-center justify-center gap-2.5 rounded-full px-7 text-base font-semibold transition-[background-color,color,border-color,scale] duration-200 active:scale-[0.98];
 }
-@utility botao-cheio { @apply bg-cacau text-nude hover:bg-ambar; }
+@utility botao-cheio { @apply bg-preto text-claro hover:bg-[#3a2c28]; }
+/* Mesmo dourado metálico da logo. */
+@utility botao-ouro {
+  color: var(--color-preto);
+  background: linear-gradient(100deg, #cf9a48, #f5dfa0 55%, #d9a856) 0 0 / 160% 100%;
+  transition: background-position 0.4s var(--ease-suave), scale 0.2s;
+  &:hover { background-position: 100% 0; }
+}
 @utility botao-linha { @apply border border-grafite/35 hover:border-grafite hover:bg-grafite/5; }
-@utility campo { @apply min-h-12 w-full rounded-xl border border-[#94867c] bg-white px-4 text-base text-grafite placeholder:text-fumo; }
+@utility campo { @apply min-h-12 w-full rounded-xl border border-[#8f7b78] bg-white px-4 text-base text-grafite placeholder:text-fumo; }
 
-/* A foto do herói se dissolve no fundo nude, no celular, para o texto respirar. */
-.heroi-img { mask-image: linear-gradient(transparent, #000 22%); }
-@media (min-width: 64rem) { .heroi-img { mask-image: none; } }
+/* No celular, a imagem do topo se dissolve no preto. */
+.heroi-img { mask-image: linear-gradient(transparent, #000 28%); }
+@media (min-width: 64rem) { .heroi-img { mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.35), #000 48%); } }
 
 /* Gaveta: sobe no celular, entra pela direita no desktop. */
 dialog { max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: inherit; }
-dialog::backdrop { background: rgb(42 29 24 / 0.62); }
+dialog::backdrop { background: rgb(14 11 10 / 0.7); }
 .gaveta {
   position: fixed; inset: auto 0 0 0; width: 100%; max-height: 92dvh; overflow-y: auto; overscroll-behavior: contain;
-  border-radius: 1.5rem 1.5rem 0 0; background: var(--color-nude);
+  border-radius: 1.5rem 1.5rem 0 0; background: var(--color-claro);
 }
 .gaveta[open] { animation: sobe 0.38s var(--ease-suave); }
 @media (min-width: 48rem) {
   .gaveta { inset: 0 0 0 auto; width: 30rem; height: 100dvh; max-height: 100dvh; border-radius: 0; }
   .gaveta[open] { animation-name: entra; }
 }
-.tela { position: fixed; inset: 0; width: 100%; height: 100dvh; background: #1c1310; color: var(--color-nude); }
+.tela { position: fixed; inset: 0; width: 100%; height: 100dvh; background: var(--color-preto); color: var(--color-claro); }
 .tela[open] { animation: aparece 0.25s ease-out; }
 .painel-ativo { animation: aparece 0.3s ease-out; }
 @keyframes sobe { from { transform: translateY(100%); } }

@@ -23,6 +23,7 @@ npm run deploy    # gera dist/ e publica na branch gh-pages
 | Títulos, Open Graph e JSON-LD | `src/seo/head.ts` |
 | Cabeçalhos de segurança | `vercel.json` |
 | Cores e fontes | `src/index.css` |
+| Logo | `scripts/arte/logo.py` (gera `src/components/logo-path.ts` e `public/img/logo.svg`) |
 
 ```
 src/

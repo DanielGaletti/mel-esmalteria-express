@@ -3,7 +3,9 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { Diferenciais } from './components/Diferenciais'
 import { Servicos } from './components/Servicos'
+import { Gel } from './components/Gel'
 import { Galeria } from './components/Galeria'
+import { Vitrine } from './components/Vitrine'
 import { Sobre } from './components/Sobre'
 import { Contato } from './components/Contato'
 import { Footer } from './components/Footer'
@@ -18,14 +20,16 @@ export function App() {
 
   return (
     <>
-      <a href="#conteudo" className="sr-only z-50 rounded-full bg-cacau px-5 py-3 text-nude focus:not-sr-only focus:fixed focus:left-4 focus:top-3">
+      <a href="#conteudo" className="sr-only z-50 rounded-full bg-preto px-5 py-3 text-claro focus:not-sr-only focus:fixed focus:left-4 focus:top-3">
         Pular para o conteúdo
       </a>
       <Header onAgendar={() => agendar()} />
       <main id="conteudo">
         <Hero />
         <Diferenciais />
+        <Vitrine />
         <Servicos onEscolher={(servico) => agendar({ servico })} />
+        <Gel onEscolher={() => agendar({ servico: 'esmaltacao-gel' })} />
         <Galeria onEscolher={(estilo) => agendar({ servico: 'decoradas', obs: `Gostei do estilo "${estilo}" da galeria.` })} />
         <Sobre />
         <Contato />
